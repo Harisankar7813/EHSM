@@ -1,0 +1,16 @@
+<mvc:View
+    controllerName="EHSM.controller.Login"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc">
+
+    <Page title="EHSM PORTAL - Login">
+        <content>
+            <VBox class="sapUiSmallMargin" alignItems="Center" justifyContent="Center">
+                <Input id="empId" placeholder="Enter EMPID" width="300px"/>
+                <Input id="password" placeholder="Enter Password" type="Password" width="300px"/>
+                <Button text="Login" press="onLogin"/>
+                <Text id="msgText" class="sapUiSmallMarginTop" text=""/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,66 @@
+<mvc:View
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    controllerName="EHSM.controller.IncidentManagement"
+    displayBlock="true">
+
+    <Page title="Incident Management">
+        <content>
+            <Table
+                id="incidentTable"
+                inset="false"
+                growing="true"
+                growingScrollToLoad="true"
+                items="{
+                    path: '/ZHS_INC_MANAGEMENT_EHSM'
+                }">
+
+                <headerToolbar>
+                    <Toolbar>
+                        <Title text="Incidents" level="H2"/>
+                        <ToolbarSpacer/>
+                        <Button text="Refresh" press="onRefresh"/>
+                    </Toolbar>
+                </headerToolbar>
+
+                <columns>
+                    <Column>
+                        <Text text="Incident ID"/>
+                    </Column>
+                    <Column>
+                        <Text text="Title"/>
+                    </Column>
+                    <Column>
+                        <Text text="Location"/>
+                    </Column>
+                    <Column>
+                        <Text text="Category"/>
+                    </Column>
+                    <Column>
+                        <Text text="Status"/>
+                    </Column>
+                    <Column>
+                        <Text text="Created On"/>
+                    </Column>
+                    <Column>
+                        <Text text="Created By"/>
+                    </Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{incident_id}"/>
+                            <Text text="{title}"/>
+                            <Text text="{location}"/>
+                            <Text text="{incident_grp}"/>
+                            <Text text="{inc_rec_status}"/>
+                            <Text text="{path: 'created_on', type: 'sap.ui.model.type.Date', formatOptions: { style: 'medium' }}"/>
+                            <Text text="{created_by}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>

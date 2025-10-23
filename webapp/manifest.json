@@ -1,0 +1,138 @@
+{
+	"_version": "1.7.0",
+	"sap.app": {
+		"id": "EHSM",
+		"type": "application",
+		"i18n": "i18n/i18n.properties",
+		"applicationVersion": {
+			"version": "1.0.0"
+		},
+		"title": "{{appTitle}}",
+		"description": "{{appDescription}}",
+		"sourceTemplate": {
+			"id": "servicecatalog.connectivityComponent",
+			"version": "0.0.0"
+		},
+		"dataSources": {
+			"ZHS_LOGIN_EHSM_CDS": {
+				"uri": "/sap/opu/odata/sap/ZHS_LOGIN_EHSM_CDS/",
+				"type": "OData",
+				"settings": {
+					"odataVersion": "2.0",
+					"localUri": "localService/ZHS_LOGIN_EHSM_CDS/metadata.xml"
+				}
+			},
+			"ZHS_INC_MANAGEMENT_EHSM_CDS": {
+				"uri": "/sap/opu/odata/sap/ZHS_INC_MANAGEMENT_EHSM_CDS/",
+				"type": "OData",
+				"settings": {
+					"odataVersion": "2.0",
+					"localUri": "localService/ZHS_INC_MANAGEMENT_EHSM_CDS/metadata.xml"
+				}
+			},
+			"ZHS_RISKASSESMENT_EHSM_CDS": {
+				"uri": "/sap/opu/odata/sap/ZHS_RISKASSESMENT_EHSM_CDS/",
+				"type": "OData",
+				"settings": {
+					"odataVersion": "2.0",
+					"localUri": "localService/ZHS_RISKASSESMENT_EHSM_CDS/metadata.xml"
+				}
+			}
+		}
+	},
+	"sap.ui": {
+		"technology": "UI5",
+		"icons": {
+			"icon": "",
+			"favIcon": "",
+			"phone": "",
+			"phone@2": "",
+			"tablet": "",
+			"tablet@2": ""
+		},
+		"deviceTypes": {
+			"desktop": true,
+			"tablet": true,
+			"phone": true
+		},
+		"supportedThemes": [
+			"sap_hcb",
+			"sap_belize"
+		]
+	},
+	"sap.ui5": {
+		"rootView": {
+			"viewName": "EHSM.view.App",
+			"type": "XML"
+		},
+		"dependencies": {
+			"minUI5Version": "1.30.0",
+			"libs": {
+				"sap.ui.core": {},
+				"sap.m": {},
+				"sap.ui.layout": {},
+				"sap.ushell": {},
+				"sap.collaboration": {},
+				"sap.ui.comp": {},
+				"sap.uxap": {}
+			}
+		},
+		"routing": {
+			"config": {
+				"routerClass": "sap.m.routing.Router",
+				"viewType": "XML",
+				"viewPath": "EHSM.view",
+				"targetAggregation": "pages"
+			},
+			"routes": [
+				{
+					"pattern": "",
+					"name": "Login",
+					"view": "Login",
+					"targetAggregation": "pages",
+					"controlId": "app"
+				},
+				{
+					"pattern": "Dashboard",
+					"name": "Dashboard",
+					"view": "Dashboard",
+					"targetAggregation": "pages",
+					"controlId": "app"
+				},
+				{
+					"pattern": "IncidentManagement",
+					"name": "IncidentManagement",
+					"view": "IncidentManagement",
+					"targetAggregation": "pages",
+					"controlId": "app"
+				},
+				{
+					"pattern": "RiskAssesment",
+					"name": "RiskAssesment",
+					"view": "RiskAssesment",
+					"targetAggregation": "pages",
+					"controlId": "app"
+				}
+			]
+		},
+		"contentDensities": {
+			"compact": true,
+			"cozy": true
+		},
+		"models": {
+			"i18n": {
+				"type": "sap.ui.model.resource.ResourceModel",
+				"settings": {
+					"bundleName": "EHSM.i18n.i18n"
+				}
+			}
+		},
+		"resources": {
+			"css": [
+				{
+					"uri": "css/style.css"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,25 @@
+<mvc:View
+    controllerName="EHSM.controller.Dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="DASHBOARD">
+        <content>
+            <TileContainer id="tileContainer">
+                <!-- Planning Orders Tile -->
+                <StandardTile
+                    icon="sap-icon://business-objects-experience"
+                    title="RISK ASSESMENT"
+                    info="View Risk Assesment data"
+                    press="onRiskTilePress"/>
+
+                <!-- Production Orders Tile -->
+                <StandardTile
+                    icon="sap-icon://factory"
+                    title="INCIDENT MANAGEMENT"
+                    info="View Incident Management data"
+                    press="onIncidentTilePress"/>
+            </TileContainer>
+        </content>
+    </Page>
+</mvc:View>
